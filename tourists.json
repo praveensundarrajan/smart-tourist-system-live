@@ -1,0 +1,5 @@
+[
+  { "id": "T001", "name": "DIvyesh ", "coords": [28.6139, 77.2090], "city": "New Delhi", "safetyScore": 92, "phone": "+91 9603939191" },
+  { "id": "T002", "name": "anirudh", "coords": [26.1584, 91.7615], "city": "Guwahati", "safetyScore": 87, "phone": "+9 9390878836" },
+  { "id": "T003", "name": "praveen", "coords": [19.0760, 72.8777], "city": "Mumbai", "safetyScore": 70, "phone": "+91-9876543211" }
+]
